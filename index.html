@@ -1,0 +1,187 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#071426">
+  <meta name="description" content="اكتشف دول العالم وثقافاتها ومعالمها في رحلة تعليمية ممتعة.">
+  <title>حول العالم في دقيقة | World in a Minute</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+
+  <header class="site-header">
+    <a href="#home" class="brand">
+      <span>🌍</span>
+      <strong>WORLD IN A MINUTE</strong>
+    </a>
+
+    <nav class="main-nav">
+      <a href="#home">الرئيسية</a>
+      <a href="#explore">اكتشف الدول</a>
+      <a href="#daily">دولة اليوم</a>
+      <a href="#quiz">اختبر نفسك</a>
+    </nav>
+
+    <a href="#explore" class="header-button">ابدأ الرحلة ↗</a>
+  </header>
+
+  <main>
+
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <span class="eyebrow">✦ رحلة معرفية حول العالم</span>
+
+        <h1>
+          العالم أكبر من أن تراه،
+          <span>وأجمل من ألا تكتشفه.</span>
+        </h1>
+
+        <p>
+          اكتشف ثقافات الشعوب وأسرار الدول وأجمل المعالم.
+          رحلة تعليمية تأخذك حول العالم في دقيقة واحدة.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#explore" class="primary-button">اكتشف العالم الآن ↗</a>
+          <a href="#daily" class="secondary-button">دولة اليوم</a>
+        </div>
+
+        <div class="hero-stats">
+          <div>
+            <strong id="countryCount">195+</strong>
+            <span>دولة حول العالم</span>
+          </div>
+          <div>
+            <strong>7</strong>
+            <span>قارات</span>
+          </div>
+          <div>
+            <strong>∞</strong>
+            <span>معلومات لا تنتهي</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="globe-circle">
+          <span class="globe">🌐</span>
+          <span class="orbit orbit-one"></span>
+          <span class="orbit orbit-two"></span>
+          <span class="floating-card">✈️ رحلة جديدة تبدأ هنا</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section explore-section" id="explore">
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">EXPLORE THE WORLD</span>
+          <h2>اكتشف دول العالم</h2>
+          <p>كل دولة حكاية تستحق أن تُكتشف.</p>
+        </div>
+        <span class="section-symbol">🧭</span>
+      </div>
+
+      <div class="search-box">
+        <span>🔎</span>
+        <input
+          id="countrySearch"
+          type="search"
+          placeholder="ابحث عن دولة بالاسم العربي أو الإنجليزي..."
+          autocomplete="off">
+      </div>
+
+      <div class="continent-filters" id="continentFilters">
+        <button class="filter-button active" data-region="all">كل الدول</button>
+        <button class="filter-button" data-region="Africa">أفريقيا</button>
+        <button class="filter-button" data-region="Asia">آسيا</button>
+        <button class="filter-button" data-region="Europe">أوروبا</button>
+        <button class="filter-button" data-region="Americas">الأمريكتان</button>
+        <button class="filter-button" data-region="Oceania">أوقيانوسيا</button>
+      </div>
+
+      <div class="results-info">
+        <span id="resultsCount">جاري تجهيز دول العالم...</span>
+        <span>🌍 رحلة المعرفة</span>
+      </div>
+
+      <div class="country-grid" id="countryGrid" aria-live="polite">
+        <div class="loading-message">جاري تحميل دول العالم... 🌍</div>
+      </div>
+
+      <button class="more-button" id="loadMore" hidden>
+        عرض المزيد
+      </button>
+    </section>
+
+    <section class="daily-section" id="daily">
+      <div class="daily-content">
+        <span class="eyebrow">COUNTRY OF THE DAY</span>
+        <h2>دولة اليوم 🌟</h2>
+        <p>كل يوم فرصة لاكتشاف مكان جديد وثقافة مختلفة.</p>
+
+        <div id="dailyCountry" class="daily-country">
+          جاري اختيار دولة اليوم...
+        </div>
+      </div>
+
+      <div class="daily-decoration">✈️</div>
+    </section>
+
+    <section class="quiz-section" id="quiz">
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">TEST YOUR KNOWLEDGE</span>
+          <h2>هل أنت مستكشف حقيقي؟</h2>
+          <p>اختبر معلوماتك عن جغرافيا وثقافات العالم.</p>
+        </div>
+        <span class="section-symbol">🧠</span>
+      </div>
+
+      <div class="quiz-card">
+        <div class="quiz-icon">🏆</div>
+        <h3>تحدي الدقيقة</h3>
+        <p>أسئلة قصيرة وممتعة، واكتشف مستواك في معرفة العالم.</p>
+
+        <button id="startQuiz" class="primary-button">
+          ابدأ الاختبار
+        </button>
+
+        <div id="quizArea" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section class="about-section">
+      <span class="eyebrow">OUR MISSION</span>
+      <h2>المعرفة تقرّب العالم</h2>
+      <p>
+        نؤمن أن التعرف على ثقافات الشعوب هو بداية التفاهم
+        والتواصل بين المجتمعات. هدفنا جعل المعرفة الجغرافية
+        تجربة سهلة وممتعة ومتاحة للجميع.
+      </p>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="brand">
+      <span>🌍</span>
+      <strong>WORLD IN A MINUTE</strong>
+    </div>
+
+    <p>اكتشف العالم... دقيقة واحدة كل يوم.</p>
+    <p>© 2026 World in a Minute</p>
+  </footer>
+
+</body>
+          </html>
+          
