@@ -224,13 +224,14 @@ async function loadCountries() {
     }
 
     
-      allCountries = data.filter(country =>
-  country.cca2 !== "IL"
-);
-      .filter(country => country.name?.common && country.region)
-      .sort((a, b) =>
-        getArabicName(a).localeCompare(getArabicName(b), "ar")
-      );
+      allCountries = data
+  .filter(country => country.cca2 !== "IL")
+  .filter(country => country.name?.common && country.region)
+  .sort((a, b) =>
+    getArabicName(a).localeCompare(getArabicName(b), "ar")
+  );
+        
+      
 
     countryCount.textContent =
       formatNumber(allCountries.length) + "+";
