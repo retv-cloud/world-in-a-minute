@@ -13,7 +13,7 @@ let allCountries = [];
 let filteredCountries = [];
 let activeRegion = "all";
 let visibleCount = 12;
-,subregion,languages,currencies,population,area,continents";
+
 const countryAPI = "https://restcountries.conventus.de/v3.1/all?fields=name,translations,flags,capital,region,languages,currencies,population,area,continents";
 function getArabicName(country) {
   return (
