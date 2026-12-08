@@ -223,7 +223,7 @@ async function loadCountries() {
       throw new Error("بيانات الدول غير متاحة");
     }
 
-    allCountries = data
+    
       allCountries = data.filter(country =>
   country.cca2 !== "IL"
 );
